@@ -5,32 +5,32 @@
     "futures": {
       "funding_rate": 5e-05,
       "high_24h": 0.06151,
-      "index_price": 0.05820714,
+      "index_price": 0.05820546,
       "low_24h": 0.05784,
-      "mark_price": 0.05814313,
+      "mark_price": 0.05812409,
       "next_funding_time": "2026-11-28T16:00:00.000+00:00",
       "next_funding_time_ms": 1795881600000,
-      "open_interest": 28555447.0,
-      "price": 0.05814,
-      "price_change_24h": -0.00122,
-      "price_change_pct_24h": -2.055,
-      "upstream_time": "2026-11-28T14:59:50.235+00:00",
-      "upstream_timestamp_ms": 1795877990235,
-      "volume_24h_base": 25301034.0,
-      "volume_24h_quote": 1512930.54441
+      "open_interest": 28552880.0,
+      "price": 0.0581,
+      "price_change_24h": -0.00098,
+      "price_change_pct_24h": -1.659,
+      "upstream_time": "2026-11-28T15:01:00.470+00:00",
+      "upstream_timestamp_ms": 1795878060470,
+      "volume_24h_base": 25102210.0,
+      "volume_24h_quote": 1501150.76539
     },
     "next_funding_time": "2026-11-28T16:00:00.000+00:00",
-    "open_interest": 28555447.0,
+    "open_interest": 28552880.0,
     "spot": {
       "high_24h": 0.0616,
       "low_24h": 0.058,
       "price": 0.0582,
-      "price_change_24h": -0.0012,
-      "price_change_pct_24h": -2.02,
-      "upstream_time": "2026-11-28T15:00:00.453+00:00",
-      "upstream_timestamp_ms": 1795878000453,
-      "volume_24h_base": 3514811.1,
-      "volume_24h_quote": 210751.24858
+      "price_change_24h": -0.0009,
+      "price_change_pct_24h": -1.523,
+      "upstream_time": "2026-11-28T15:01:01.339+00:00",
+      "upstream_timestamp_ms": 1795878061339,
+      "volume_24h_base": 3499838.3,
+      "volume_24h_quote": 209859.33425
     },
     "spot_price": 0.0582
   },
@@ -45,8 +45,8 @@
     "4h": 4046475.0
   },
   "gate": "PASS",
-  "generated_at_utc": "2026-11-28T15:00:05.841+00:00",
-  "github_bridge_published_at_utc": "2026-11-28T15:00:28.451Z",
+  "generated_at_utc": "2026-11-28T15:01:02.832+00:00",
+  "github_bridge_published_at_utc": "2026-11-28T15:01:29.452Z",
   "integrity": {
     "current_price_inside_24h_range": true,
     "monotonic_timestamps": true,
@@ -56,18 +56,18 @@
     "futures": {
       "high_24h": 0.06151,
       "low_24h": 0.05784,
-      "price_change_24h": -0.00122,
-      "price_change_pct_24h": -2.055
+      "price_change_24h": -0.00098,
+      "price_change_pct_24h": -1.659
     },
     "spot": {
       "high_24h": 0.0616,
       "low_24h": 0.058,
-      "price_change_24h": -0.0012,
-      "price_change_pct_24h": -2.02
+      "price_change_24h": -0.0009,
+      "price_change_pct_24h": -1.523
     }
   },
   "oi": {
-    "current": 28555447.0
+    "current": 28552880.0
   },
   "providers": {
     "binance_funding_current": {
@@ -119,10 +119,10 @@
       "status": "OK"
     }
   },
-  "published_at_utc": "2026-11-28T15:00:05.893Z",
-  "request_id": "8ea4e663f91270e07b5df16eec1983b3",
+  "published_at_utc": "2026-11-28T15:01:02.882Z",
+  "request_id": "e73b47891e2921af3c068941c212a6e8",
   "schema": "AVNT_PUBLIC_SNAPSHOT_V1",
-  "snapshot_id": "20261128T150005893Z-8ea4e663",
+  "snapshot_id": "20261128T150102882Z-e73b4789",
   "source": "BINANCE_VIA_VPS_RELAY_V2_LOCAL_SNAPSHOT",
   "spot_volume": {
     "1h": 58034.4,
@@ -135,11 +135,11 @@
       "data_points": {
         "futures": 4,
         "futures_previous": 4,
-        "oi": 3,
+        "oi": 4,
         "spot": 4,
         "spot_previous": 4
       },
-      "end_utc": "2026-11-28T15:00:05.836+00:00",
+      "end_utc": "2026-11-28T15:01:02.828+00:00",
       "funding_avg": null,
       "funding_current": 5e-05,
       "funding_event_count": 0,
@@ -150,9 +150,9 @@
       "futures_volume_prev_window_base": 1176542.0,
       "futures_volume_quote": 57425.049979999996,
       "futures_volume_vs_prev_pct": -15.949621857953222,
-      "oi_change": -12116.0,
-      "oi_change_pct": -0.04241173809610421,
-      "oi_end": 28555447.0,
+      "oi_change": -14683.0,
+      "oi_change_pct": -0.05139745381851357,
+      "oi_end": 28552880.0,
       "oi_start": 28567563.0,
       "oi_start_at_utc": "2026-11-28T14:00:00.000+00:00",
       "price_change": 0.0,
@@ -164,7 +164,7 @@
       "spot_volume_prev_window_base": 175736.1,
       "spot_volume_quote": 3375.35669,
       "spot_volume_vs_prev_pct": -66.97639244298695,
-      "start_utc": "2026-11-28T14:00:05.836+00:00",
+      "start_utc": "2026-11-28T14:01:02.828+00:00",
       "valid": true,
       "volume_end_utc": "2026-11-28T15:00:00.000+00:00",
       "volume_method": "completed_15m_candles_equal_windows",
@@ -175,11 +175,11 @@
       "data_points": {
         "futures": 96,
         "futures_previous": 96,
-        "oi": 95,
+        "oi": 96,
         "spot": 96,
         "spot_previous": 96
       },
-      "end_utc": "2026-11-28T15:00:05.836+00:00",
+      "end_utc": "2026-11-28T15:01:02.828+00:00",
       "funding_avg": 4.136666666666667e-05,
       "funding_current": 5e-05,
       "funding_event_count": 6,
@@ -239,9 +239,9 @@
       "futures_volume_prev_window_base": 30945142.0,
       "futures_volume_quote": 1506731.59499,
       "futures_volume_vs_prev_pct": -18.57716471296206,
-      "oi_change": -356100.0,
-      "oi_change_pct": -1.2316878097183848,
-      "oi_end": 28555447.0,
+      "oi_change": -358667.0,
+      "oi_change_pct": -1.2405666151313222,
+      "oi_end": 28552880.0,
       "oi_start": 28911547.0,
       "oi_start_at_utc": "2026-11-27T15:00:00.000+00:00",
       "price_change": -0.0011999999999999997,
@@ -253,7 +253,7 @@
       "spot_volume_prev_window_base": 4392006.0,
       "spot_volume_quote": 210751.24858,
       "spot_volume_vs_prev_pct": -19.972534190527057,
-      "start_utc": "2026-11-27T15:00:05.836+00:00",
+      "start_utc": "2026-11-27T15:01:02.828+00:00",
       "valid": true,
       "volume_end_utc": "2026-11-28T15:00:00.000+00:00",
       "volume_method": "completed_15m_candles_equal_windows",
@@ -264,11 +264,11 @@
       "data_points": {
         "futures": 192,
         "futures_previous": 192,
-        "oi": 191,
+        "oi": 192,
         "spot": 192,
         "spot_previous": 192
       },
-      "end_utc": "2026-11-28T15:00:05.836+00:00",
+      "end_utc": "2026-11-28T15:01:02.828+00:00",
       "funding_avg": 4.106333333333334e-05,
       "funding_current": 5e-05,
       "funding_event_count": 12,
@@ -376,9 +376,9 @@
       "futures_volume_prev_window_base": 83226507.0,
       "futures_volume_quote": 3388695.45318,
       "futures_volume_vs_prev_pct": -32.54366184081232,
-      "oi_change": 1050638.0,
-      "oi_change_pct": 3.8198338334216375,
-      "oi_end": 28555447.0,
+      "oi_change": 1048071.0,
+      "oi_change_pct": 3.810500920039117,
+      "oi_end": 28552880.0,
       "oi_start": 27504809.0,
       "oi_start_at_utc": "2026-11-26T15:00:00.000+00:00",
       "price_change": -0.0024999999999999953,
@@ -390,7 +390,7 @@
       "spot_volume_prev_window_base": 13799409.4,
       "spot_volume_quote": 478527.00807,
       "spot_volume_vs_prev_pct": -42.7017717149547,
-      "start_utc": "2026-11-26T15:00:05.836+00:00",
+      "start_utc": "2026-11-26T15:01:02.828+00:00",
       "valid": true,
       "volume_end_utc": "2026-11-28T15:00:00.000+00:00",
       "volume_method": "completed_15m_candles_equal_windows",
@@ -401,11 +401,11 @@
       "data_points": {
         "futures": 16,
         "futures_previous": 16,
-        "oi": 15,
+        "oi": 16,
         "spot": 16,
         "spot_previous": 16
       },
-      "end_utc": "2026-11-28T15:00:05.836+00:00",
+      "end_utc": "2026-11-28T15:01:02.828+00:00",
       "funding_avg": 5e-05,
       "funding_current": 5e-05,
       "funding_event_count": 1,
@@ -425,9 +425,9 @@
       "futures_volume_prev_window_base": 3834343.0,
       "futures_volume_quote": 236822.17509,
       "futures_volume_vs_prev_pct": 5.532421069267923,
-      "oi_change": -6668.0,
-      "oi_change_pct": -0.023345610085245827,
-      "oi_end": 28555447.0,
+      "oi_change": -9235.0,
+      "oi_change_pct": -0.03233303976263313,
+      "oi_end": 28552880.0,
       "oi_start": 28562115.0,
       "oi_start_at_utc": "2026-11-28T11:00:00.000+00:00",
       "price_change": -0.0010999999999999968,
@@ -439,7 +439,7 @@
       "spot_volume_prev_window_base": 702620.5,
       "spot_volume_quote": 21006.07496,
       "spot_volume_vs_prev_pct": -48.97014818098817,
-      "start_utc": "2026-11-28T11:00:05.836+00:00",
+      "start_utc": "2026-11-28T11:01:02.828+00:00",
       "valid": true,
       "volume_end_utc": "2026-11-28T15:00:00.000+00:00",
       "volume_method": "completed_15m_candles_equal_windows",
